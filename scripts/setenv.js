@@ -4,7 +4,11 @@ require('dotenv').config({ path: '.env' });
 
 const environments = ['DEV', 'PROD'];
 
+// Variables with a per-environment suffix, e.g. PK_API_URL_DEV / PK_API_URL_PROD
 const variables = ['PK_API_URL', 'PK_SSO_URL'];
+
+// Variables with a single value shared across environments, e.g. PK_RANDOM_BG_URL
+const plainVariables = ['PK_RANDOM_BG_URL'];
 
 const paths = {
   DEV: './src/environments/environment.development.ts',
@@ -19,6 +23,9 @@ environments.forEach(env => {
   let variableList = '';
   variables.forEach(key => {
     variableList += `  ${key}: '${process.env[key + '_' + env]}',\n`;
+  });
+  plainVariables.forEach(key => {
+    variableList += `  ${key}: '${process.env[key]}',\n`;
   });
   const content = `
 export const environment = {

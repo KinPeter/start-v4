@@ -45,6 +45,9 @@ PK_SSO_URL_DEV=
 PK_API_URL_PROD=
 # URL of production SSO page
 PK_SSO_URL_PROD=
+
+# URL for the random backgrounds API
+PK_RANDOM_BG_URL=
 ```
 
 ### Running the application

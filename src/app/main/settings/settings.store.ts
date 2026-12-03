@@ -24,8 +24,8 @@ export class SettingsStore extends LocalStore<UserSettings> {
   }
 
   public apiKeys = computed(() => {
-    const { openWeatherApiKey, locationIqApiKey, unsplashApiKey } = this.state();
-    return { openWeatherApiKey, locationIqApiKey, unsplashApiKey };
+    const { openWeatherApiKey, locationIqApiKey } = this.state();
+    return { openWeatherApiKey, locationIqApiKey };
   });
 
   public stravaSettings = computed(() => {

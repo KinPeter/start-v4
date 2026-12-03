@@ -60,25 +60,23 @@ import { PkIconButtonComponent } from '../../common/pk-icon-button.component';
         </div>
       }
     </div>
-    <div class="bg-info">
-      @if (randomBgEnabled() && !isSmallScreen) {
-        <p>Current image: {{ imageDescription() }}</p>
-      } @else if (randomBgEnabled() && isSmallScreen) {
-        <p>No background image on small screen</p>
-      } @else {
-        <p>Random background service is not available</p>
-      }
-    </div>
+    @if (isSmallScreen || !randomBgEnabled()) {
+      <div class="bg-info">
+        @if (randomBgEnabled()) {
+          <p>No background image on small screen</p>
+        } @else {
+          <p>Random background service is not available</p>
+        }
+      </div>
+    }
   `,
 })
 export class RandomBackgroundComponent {
   public randomBgEnabled: Signal<boolean>;
-  public imageDescription: Signal<string | null>;
   public isSmallScreen = window.innerWidth < 430;
 
   constructor(private randomBackgroundService: RandomBackgroundService) {
     this.randomBgEnabled = this.randomBackgroundService.enabled;
-    this.imageDescription = this.randomBackgroundService.description;
   }
 
   public loadNewBackground(): void {
