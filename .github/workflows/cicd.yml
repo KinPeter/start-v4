@@ -32,6 +32,7 @@ jobs:
         env:
           PK_API_URL_PROD: ${{ secrets.PROD_API_URL }}
           PK_SSO_URL_PROD: ${{ secrets.PROD_SSO_URL }}
+          PK_RANDOM_BG_URL: ${{ secrets.RANDOM_BG_URL }}
 
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
