@@ -72,7 +72,7 @@
   code {
     font-family: monospace;
     font-size: 1.05em;
-    color: var(--color-accent-light);
+    color: var(--color-code-text);
     background-color: var(--color-bg-darker);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-sm);
@@ -92,6 +92,39 @@
       background: none;
       border: none;
       padding: 0;
+
+      .tok-comment {
+        color: var(--color-code-comment);
+      }
+
+      .tok-string {
+        color: var(--color-code-string);
+      }
+
+      .tok-number {
+        color: var(--color-code-number);
+      }
+
+      .tok-keyword {
+        color: var(--color-code-keyword);
+        font-weight: 700;
+      }
+
+      .tok-tag {
+        color: var(--color-code-tag);
+      }
+
+      .tok-attr {
+        color: var(--color-code-attr);
+      }
+
+      .tok-key {
+        color: var(--color-code-key);
+      }
+
+      .tok-command {
+        color: var(--color-code-command);
+      }
     }
   }
 

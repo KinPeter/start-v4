@@ -28,6 +28,17 @@ html {
   --color-white: #fff;
   --color-black: #000;
 
+  // Dracula token palette for markdown code (mirrors the my-vs-code theme)
+  --color-code-text: #a9b7c6;
+  --color-code-comment: #808080;
+  --color-code-string: #6a8759;
+  --color-code-keyword: #cc7832;
+  --color-code-number: #6897bb;
+  --color-code-tag: #ffc66d;
+  --color-code-attr: #bababa;
+  --color-code-key: #9876aa;
+  --color-code-command: #ffc66d;
+
   // Full palette
   --color-tomato-0: #fff0e4;
   --color-tomato-1: #ffe0cf;
